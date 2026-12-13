@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 989744, "objective": 989744, "improves_record": true, "exact_bound": "61859/62500", "message": "The balance identities and the weighted-square bound hold exactly."}
